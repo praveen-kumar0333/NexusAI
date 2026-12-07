@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.mongo-data/
+.uploads/
+chroma_data/
+.langgraph_data/
+.venv/

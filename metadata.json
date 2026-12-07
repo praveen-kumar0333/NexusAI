@@ -1,0 +1,6 @@
+{
+  "name": "NexusAI – Autonomous Business Intelligence & Workflow Automation",
+  "description": "Autonomous business intelligence and workflow automation platform featuring AI agents, document knowledge base, RAG foundation, and enterprise workspace management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
